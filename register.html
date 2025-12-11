@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Register — To-Do App</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="center">
+    <div class="card auth-card">
+      <h2>Create Account</h2>
+
+      <form id="registerForm" novalidate>
+        <label>Full name</label>
+        <input id="name" type="text" placeholder="Your name" required>
+
+        <label>Email</label>
+        <input id="email" type="email" placeholder="you@example.com" required>
+
+        <label>Password</label>
+        <div class="password-row">
+          <input id="password" type="password" placeholder="Minimum 6 characters" required minlength="6">
+          <button type="button" id="togglePassReg" class="small-btn">Show</button>
+        </div>
+
+        <label>Confirm password</label>
+        <input id="confirmPassword" type="password" placeholder="Repeat password" required minlength="6">
+
+        <p id="errorMsg" class="error"></p>
+
+        <button type="submit" class="btn full">Register</button>
+
+        <p class="muted">Already have an account? <a href="login.html">Login</a></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/register.js"></script>
+</body>
+</html>
